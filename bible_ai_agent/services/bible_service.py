@@ -13,7 +13,7 @@ class BibleService:
     def getBooksInBible(self, bibleId : int):
         return self.client.getCall(f"bibles/{bibleId}/books")
 
-    def getBibleChapterInBook(self, bibleId : int, bookId : int):
+    def getBibleChaptersInBook(self, bibleId : int, bookId : int):
         return self.client.getCall(f"bibles/{bibleId}/books/{bookId}/chapters")
     
     def getVersesInChapterBook(self, bibleId: int, bookId : int, chapterId : int):
