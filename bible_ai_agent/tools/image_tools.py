@@ -10,7 +10,7 @@ def createImage(prompt : str):
 
 def writeHTML(fileName : str, htmlStr : str):
     print(f"Calling writeHTML tool to write in {fileName}")
-    with open(fileName) as f:
+    with open(fileName, "w") as f:
         f.write(htmlStr)
     return {
         "status": f"written html to {fileName}"
